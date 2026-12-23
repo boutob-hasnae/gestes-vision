@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.idea/
+
+# Données personnelles : à partager par un lien privé, jamais dans Git
+dataset/
+models/
+outputs/
+rapport/
